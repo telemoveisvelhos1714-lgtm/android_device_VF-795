@@ -8,7 +8,7 @@
 /cache          ext4     /dev/block/platform/mtk-msdc.0/by-name/cache           flags=display="Cache";backup=1;wipeingui
 /data           ext4     /dev/block/platform/mtk-msdc.0/by-name/userdata        length=-16384;flags=encryptable=/dev/block/platform/mtk-msdc.0/by-name/metadata
 
-# Partições críticas MediaTek (IMEI, Baseband, Bootloader, Logo)
+# Critical MediaTek partitions (IMEI, Baseband, Bootloader, Logo)
 /nvram          emmc     /dev/block/platform/mtk-msdc.0/by-name/nvram           flags=display="NVRAM (IMEI)";backup=1;flashimg=1
 /nvdata         ext4     /dev/block/platform/mtk-msdc.0/by-name/nvdata          flags=display="NVDATA";backup=1;wipeingui
 /protect_f      ext4     /dev/block/platform/mtk-msdc.0/by-name/protect1        flags=display="Protect_f";backup=1
@@ -17,6 +17,6 @@
 /logo           emmc     /dev/block/platform/mtk-msdc.0/by-name/logo            flags=display="Boot Logo";backup=1;flashimg=1
 /misc           emmc     /dev/block/platform/mtk-msdc.0/by-name/para            flags=display="Misc"
 
-# Armazenamento externo
-/external_sd    auto     /dev/block/mmcblk1p1   /dev/block/mmcblk1              flags=display="Cartão MicroSD";storage;wipeingui;removable;backup=0
-/usb-otg        vfat     /dev/block/sda1        /dev/block/sda
+# External storage
+/external_sd    auto     /dev/block/mmcblk1p1   /dev/block/mmcblk1              flags=display="MicroSD Card";storage;wipeingui;removable;backup=0
+/usb-otg        vfat     /dev/block/sda1        /dev/block/sda                  flags=display="USB-OTG";storage;wipeingui;removable;backup=0
